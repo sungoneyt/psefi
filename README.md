@@ -1,4 +1,4 @@
-# StarPSX UEFI
+# psefi
 
 This builds a PlayStation 1 emulator as a native x86-64 UEFI application. It
 boots from `EFI\BOOT\BOOTX64.EFI`; it does not run PowerShell in firmware.
